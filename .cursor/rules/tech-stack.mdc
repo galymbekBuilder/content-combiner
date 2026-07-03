@@ -1,0 +1,11 @@
+---
+description: Технический стек проекта
+alwaysApply: true
+---
+Next.js 15 App Router | TypeScript strict | Tailwind | Drizzle ORM
+AI: Vercel AI SDK + @ai-sdk/google → gemini-2.5-flash
+Аудио: groq-sdk → whisper-large-v3-turbo
+Очередь: @upstash/qstash
+Парсинг URL: fetch https://r.jina.ai/{url}
+YouTube: пакет youtube-transcript
+Картинки: pollinations.ai

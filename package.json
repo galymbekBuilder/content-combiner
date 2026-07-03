@@ -1,6 +1,7 @@
 {
   "name": "content-combiner",
   "version": "0.1.0",
+  "description": "Paste text, URL, YouTube, or audio — get ready-to-publish posts for Telegram, LinkedIn, and Twitter with AI-generated images.",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -9,9 +10,18 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@ai-sdk/google": "^3.0.86",
+    "@supabase/supabase-js": "^2.108.2",
+    "@upstash/qstash": "^2.11.1",
+    "ai": "^6.0.214",
+    "drizzle-kit": "^0.31.10",
+    "drizzle-orm": "^0.45.2",
+    "groq-sdk": "^1.3.0",
     "next": "16.2.9",
+    "postgres": "^3.4.9",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "youtube-transcript": "^1.3.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
